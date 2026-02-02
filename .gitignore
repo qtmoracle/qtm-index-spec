@@ -1,0 +1,3 @@
+
+# Release bundle text artifacts (tracked via HASH/MANIFEST, not git)
+release_v0.01/*.txt
